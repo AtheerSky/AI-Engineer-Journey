@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+pillow
+imagehash
+torch
+torchvision
+transformers
+accelerate
+huggingface_hub
+kagglehub
